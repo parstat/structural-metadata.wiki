@@ -20,6 +20,6 @@ We plan to divide this subsystem into three more subsystems:
 2. **Structural Metadata**
 3. Process Metadata
 
-Structural Metadata is the target for current _**structural-metadata**_ project.
+Structural Metadata is the target for current _**structural-metadata**_ github project.
 
 

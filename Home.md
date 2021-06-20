@@ -17,9 +17,9 @@ The system we are going to implement will have five components (modules or subsy
 The metadata system will be the main system of the metadata driven IAIS we are planning to build. A metadata-driven architecture is used to abstract function from logic. Metadata creates a logical self-describing framework for allowing the data to drive application features and functionality. We also plan to include in this system metadata about all statistical processes including data quality reports, micro, and macro data description (referential metadata and structural metadata)
 We plan to divide this subsystem into three more subsystems:
 1. Referencial Data
-2. Structural Metadata
+2. **Structural Metadata**
 3. Process Metadata
 
-
+Structural Metadata is the target for current _**structural-metadata**_ project.
 
 

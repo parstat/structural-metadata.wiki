@@ -1,8 +1,8 @@
-**-Microdata**
+### -Microdata
 
 Microdata is a collection of data that describes aspects of one or more statistical unit. They are the most important data source of every calculated indicator. Microdata are structured using a known model that is usually described using metadata.
 
-**-Population**
+### -Population
 
 The total membership of a defined class of people, objects or events.
 A Population is used to describe the total membership of a group of people, objects or events based on characteristics, e.g. time and geographic boundaries.
@@ -14,7 +14,7 @@ Here are 3 examples –
 
 More details: https://statswiki.unece.org/display/clickablegsim/Population
 
-**-Unit Type**
+### -Unit Type
 
 A Unit Type is a class of objects of interest.
 A Unit Type is used to describe a class or group of Units based on a single characteristic, but with no specification of time and geography. 
@@ -23,7 +23,7 @@ It concerns not only Unit Types used in dissemination, but anywhere in the stati
 
 More details: https://statswiki.unece.org/display/clickablegsim/Unit+Type
 
-**-Unit **
+### -Unit
 
 The object of interest in a Business Process.
 Here are 3 examples:
@@ -33,7 +33,7 @@ Here are 3 examples:
 
 More details: https://statswiki.unece.org/display/clickablegsim/Unit
 
-**-Variable**
+### -Variable
 
 The use of a Concept as a characteristic of a Population intended to be measured.
 The Variable combines the meaning of a Concept with a Unit Type, to define the characteristic that is to be measured.
